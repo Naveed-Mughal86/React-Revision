@@ -1,10 +1,12 @@
 import './App.css'
+import Form from './components/Input'
 import Student from './components/student'
+import State from './components/useState'
 import Students from './data/students'
 
 function App() {
   return <>
-    <div>
+    {/* <div>
       {Students.map((prop, index) => (
         <Student 
           key={index}
@@ -12,7 +14,10 @@ function App() {
           field={prop.filed}
         />
       ))}
-    </div>
+    </div> */}
+
+    {/* <State /> */}
+    <Form />
   </>
 }
 
